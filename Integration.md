@@ -77,11 +77,11 @@ class BlogController extends Controller
 ```
 
 <a name="full"></a>
-##Full Integration
+## Full Integration
 
 With full integration, we will not be utilizing Cradle's
-[Request](/docs/request.html), [Response](/docs/response.html),
-nor the [Router](/docs/routing.html) to run these flows. Instead we rely on
+Request, Response,
+nor the Router to run these flows. Instead we rely on
 the framework that we are integrating with to have these features. To do a
 full on integration it's really three steps.
 
