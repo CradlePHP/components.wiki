@@ -44,8 +44,8 @@ $app->get('/{app_id}', function($appId) {
 ```
 
 Doing it this way will return three properties, `$request` which is the
-Cradle [Request](/docs/request.html) object, `$response` which is the Cradle
-[Response](/docs/response.html) object and `$next` which is the callback to
+Cradle Request object, `$response` which is the Cradle
+Response object and `$next` which is the callback to
 trigger the flow. In [Symfony](https://symfony.com/) you an achieve the same
 in [Laravel](https://laravel.com/) with the following.
 
