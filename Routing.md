@@ -1,4 +1,3 @@
-# Routing
  - [Basics](#basics)
  - [Request Methods](#methods)
  - [Request Paths](#paths)
