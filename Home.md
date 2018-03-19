@@ -181,8 +181,6 @@ When there is no content set in your response by default the JSON data is
 outputted. Otherwise, we use `results` found in `json` for binding with
 template engines.
 
-More information about responses in depth can be found [here](/docs/response.html).
-
 <a name="routing"></a>
 ## Routing
 
