@@ -53,8 +53,6 @@ cradle()->on('update-user', function($req, $res) {
 
 ```
 
-More information in depth can be found [here](/docs/events.html).
-
 <a name="request"></a>
 ## Request
 
@@ -128,8 +126,6 @@ get the value of `foo` or get the entire staged data with `$req->getStage()`.
 Manipulating the stage likewise can be done like this `$req->setStage('foo', 'bar')`.
 In practice we manipulate stage data in preparation of a write process like
 inserting into a database.
-
-More information about requests in depth can be found [here](/docs/request.html).
 
 <a name="response"></a>
 ## Response
@@ -217,8 +213,7 @@ cradle()->route('OPTIONS', '/create/user', function($req, $res) {
 ```
 
 To enable routes you simply call `cradle()->render()` after all your route
-definitions. More information about routing in depth can be found
-[here](/docs/response.html).
+definitions. 
 
 <a name="middleware"></a>
 ## Middleware
@@ -268,6 +263,3 @@ The third argument in the above example passes the `Throwable $err` object
 when it applies. When an error is thrown, the response code would be changed
 to either 500 or 404. Errors are also triggered when we did not match a route
 to an actual request.
-
-More information about middleware in depth can be found
-[here](/docs/middleware.html).
