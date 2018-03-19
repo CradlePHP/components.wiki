@@ -1,4 +1,3 @@
-# Data
  - [ArrayAccess Trait (4)](#arrayaccess)
  - [Countable Trait (1)](#countable)
  - [Iterator Trait (5)](#iterator)
