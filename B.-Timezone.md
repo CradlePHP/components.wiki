@@ -256,7 +256,7 @@ $timezone->toRelative(int|string $time, int $level, string $default);
 - `int $level` - The granular level
 - `string $default` - The default date format
 
-Returns `Eden\Timezone\Index`
+Returns `Cradle\i18n\Timezone`
 
 #### Example
 
@@ -282,7 +282,7 @@ $timezone->setTime(*int|string $time);
 
 - `*int|string $time` - The time value
 
-Returns `Eden\Timezone\Index`
+Returns `Cradle\i18n\Timezone`
 
 #### Example
 
@@ -306,6 +306,6 @@ $timezone->validation();
 
 #### Parameters
 
-Returns `Eden\Timezone\Index`
+Returns `Cradle\i18n\Timezone`
 
 ---- 
