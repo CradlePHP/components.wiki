@@ -7,8 +7,6 @@ describes the core features of Cradle.
 - [Routing](#routing)
 - [Middleware](#middleware)
 
-A further tl;dr can be expressed by installing the [Kitchen Sink](/docs/sink.html)
-
 <a name="events"></a>
 ## Events
 
